@@ -122,6 +122,14 @@ ul, ol { list-style-position: inside; }
 .series-section { padding: 90px 0 70px; }
 .series-section--pirate { background: var(--parchment-50); }
 .series-section--silk { background: var(--parchment-100); }
+.series-section--halcyon { background: var(--pirate-900); color: var(--white); }
+.series-section--halcyon .series-genre { color: rgba(255,255,255,0.55); }
+.series-section--halcyon .series-description { color: rgba(255,255,255,0.8); }
+.halcyon-covers { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px; }
+.halcyon-covers a { display: block; transition: transform 0.2s; }
+.halcyon-covers a:hover { transform: translateY(-4px); }
+.halcyon-covers img { width: 200px; max-width: 28vw; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; box-shadow: 0 8px 30px rgba(0,0,0,0.5); }
+.halcyon-cta { text-align: center; }
 .series-header { text-align: center; margin-bottom: 50px; }
 .series-genre {
   font-family: 'Inter', sans-serif; font-size: 0.75rem; font-weight: 600;

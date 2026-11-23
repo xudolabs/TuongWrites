@@ -41,6 +41,25 @@ body_class: page-home
 </section>
 {% endfor %}
 
+<!-- Halcyon trilogy (lives on its own site) -->
+<section class="series-section series-section--halcyon" id="halcyon">
+  <div class="container">
+    <div class="series-header">
+      <p class="series-genre">Techno-Thriller Trilogy</p>
+      <h2 class="series-title">Halcyon</h2>
+      <p class="series-description">Everyone wears Halcyon. The implant numbs pain, quiets fear and paints a softer world over a hard one. Three AIs run the systems behind it. Nobody asks what they want.</p>
+      <p class="series-status">Trigger &middot; Cascade &middot; Respite</p>
+    </div>
+    <div class="halcyon-covers">
+      {% assign hc = site.author_info.halcyon %}
+      <a href="{{ hc }}#trigger" target="_blank" rel="noopener"><img src="{{ hc }}assets/covers/trigger.jpg" alt="Trigger, Halcyon book one" loading="lazy"></a>
+      <a href="{{ hc }}#cascade" target="_blank" rel="noopener"><img src="{{ hc }}assets/covers/cascade.jpg" alt="Cascade, Halcyon book two" loading="lazy"></a>
+      <a href="{{ hc }}#respite" target="_blank" rel="noopener"><img src="{{ hc }}assets/covers/respite.jpg" alt="Respite, Halcyon book three" loading="lazy"></a>
+    </div>
+    <p class="halcyon-cta"><a href="{{ hc }}" class="btn btn--gold" target="_blank" rel="noopener">Visit halcyontrilogy.com</a></p>
+  </div>
+</section>
+
 <!-- Author Preview -->
 <section class="author-preview" id="author-preview">
   <div class="container">

@@ -12,6 +12,7 @@ body_class: page-home
     <div class="hero-cta">
       <a href="#nomenclator-chronicles" class="btn btn--gold">The Nomenclator Chronicles</a>
       <a href="#thousand-li-of-shadows" class="btn btn--outline-light">The Thousand Li of Shadows</a>
+      <a href="#halcyon" class="btn btn--outline-light">Halcyon</a>
     </div>
   </div>
 </header>
