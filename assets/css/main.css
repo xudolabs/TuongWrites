@@ -186,8 +186,8 @@ ul, ol { list-style-position: inside; }
 .book-card__cover--nomenclator-chronicles { background: var(--pirate-900); }
 .book-card__cover--thousand-li-of-shadows { background: var(--silk-900); }
 .book-card__cover--default { background: #2a2a3e; }
-.book-card__cover img { max-height: 240px; width: auto; margin: 0 auto; }
-.book-card--small .book-card__cover img { max-height: 200px; }
+.book-card__cover img { max-height: 420px; width: auto; margin: 0 auto; border-radius: 3px; box-shadow: 0 8px 24px rgba(0,0,0,0.45); }
+.book-card--small .book-card__cover img { max-height: 340px; }
 .book-card__info { padding: 20px 24px 24px; flex: 1; display: flex; flex-direction: column; }
 .book-card__meta {
   font-family: 'Inter', sans-serif; font-size: 0.7rem; font-weight: 600;
