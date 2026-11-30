@@ -65,6 +65,9 @@ body_class: page-home
           — a framework for building exceptional distributed teams in the AI era.
         </p>
         <a href="{{ '/about/' | relative_url }}" class="btn btn--outline">Read Full Bio</a>
+        {% if site.author_info.goodreads %}
+        <a href="{{ site.author_info.goodreads }}" class="btn btn--outline" target="_blank" rel="noopener">Follow on Goodreads</a>
+        {% endif %}
         {% if site.author_info.updates %}
         <a href="{{ site.author_info.updates }}" class="btn btn--outline" target="_blank" rel="noopener">Notify Me of New Books</a>
         {% endif %}

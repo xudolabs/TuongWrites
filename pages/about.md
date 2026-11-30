@@ -37,7 +37,7 @@ A techno-thriller trilogy (*Trigger*, *Cascade*, *Respite*) set in a near future
 
 ## Connect
 
-[Get notified about new books]({{ site.author_info.updates }}){:target="_blank"} &middot; [LinkedIn]({{ site.author_info.linkedin }}){:target="_blank"} &middot; [Author Website]({{ site.author_info.website }}){:target="_blank"}
+[Get notified about new books]({{ site.author_info.updates }}){:target="_blank"} &middot; [Goodreads]({{ site.author_info.goodreads }}){:target="_blank"} &middot; [LinkedIn]({{ site.author_info.linkedin }}){:target="_blank"} &middot; [Author Website]({{ site.author_info.website }}){:target="_blank"}
 
 </div>
 </div>
