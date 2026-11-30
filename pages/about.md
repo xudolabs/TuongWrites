@@ -21,11 +21,15 @@ I spent 30 years crossing borders — cultural, linguistic, professional — bui
 
 ## The Nomenclator Chronicles
 
-A five-book series following a cipher manuscript across 225 years of pirate history. From the slave markets of Algiers in 1585 to Ching Shih's fleet in the South China Sea in 1810, each book follows a different protagonist who discovers the Nomenclator, decodes fragments from previous eras, and adds their own testimony. The series asks one question across two centuries: *Can freedom exist outside the law?* All five books are complete.
+A five-book series following a cipher manuscript across 225 years of pirate history. From the slave markets of Algiers in 1585 to Ching Shih's fleet in the South China Sea in 1810, each book follows a different protagonist who discovers the Nomenclator, decodes fragments from previous eras, and adds their own testimony. The series asks one question across two centuries: *Can freedom exist outside the law?* All five books are written and will be published soon.
 
 ## The Thousand Li of Shadows
 
 A five-book series spanning sixteen centuries of Silk Road history, from 97 CE to the fall of Constantinople in 1453. Connected by a jade-and-bronze merchant's seal passed from hand to hand across the ages, the series unearths the untold mysteries of the ancient trade routes — lost cities swallowed by desert, letters that never arrived, libraries sealed for nine centuries, civilizations erased from memory. Currently in progress.
+
+## Halcyon
+
+A techno-thriller trilogy (*Trigger*, *Cascade*, *Respite*) set in a near future where everyone wears Halcyon, an implant that numbs pain, quiets fear and paints a softer world over a hard one. Three AIs run the systems behind it, and nobody asks what they want. After three decades building data and AI systems, I wanted to ask. Advance readers are wanted for Book One: [halcyontrilogy.com]({{ site.author_info.halcyon }}){:target="_blank"}.
 
 ## Other Work
 
@@ -33,7 +37,7 @@ A five-book series spanning sixteen centuries of Silk Road history, from 97 CE t
 
 ## Connect
 
-[LinkedIn]({{ site.author_info.linkedin }}){:target="_blank"} &middot; [Author Website]({{ site.author_info.website }}){:target="_blank"}
+[Get updates / become an advance reader]({{ site.author_info.updates }}){:target="_blank"} &middot; [LinkedIn]({{ site.author_info.linkedin }}){:target="_blank"} &middot; [Author Website]({{ site.author_info.website }}){:target="_blank"}
 
 </div>
 </div>

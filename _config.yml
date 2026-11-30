@@ -1,5 +1,5 @@
 title: Tuong Do
-description: "Historical fiction, leadership, and stories of the people history tried to forget."
+description: "Historical fiction, techno-thrillers, and stories of the people history tried to forget."
 author: Tuong Do
 url: "https://xudolabs.github.io"
 baseurl: "/TuongWrites"
@@ -44,6 +44,7 @@ author_info:
   linkedin: https://www.linkedin.com/in/tuongdo/
   website: https://catchinglightninginabottle.com/
   halcyon: https://halcyontrilogy.com/
+  updates: https://tally.so/r/bZWW9L   # Halcyon advance-reader / updates sign-up (Tally)
 
 # Exclude
 exclude:

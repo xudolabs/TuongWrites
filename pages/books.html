@@ -8,7 +8,7 @@ body_class: page-books
 <div class="page-header page-header--dark">
   <div class="container">
     <h1 class="page-header__title">All Books</h1>
-    <p class="page-header__subtitle">Two series. Ten books. Sixteen centuries of hidden history.</p>
+    <p class="page-header__subtitle">Three series. Thirteen books. From the ancient Silk Road to the near future.</p>
   </div>
 </div>
 
@@ -19,6 +19,7 @@ body_class: page-books
     {% for series in site.data.series %}
     <button class="filter-btn" onclick="filterBooks('{{ series.id }}', this)">{{ series.title }}</button>
     {% endfor %}
+    <button class="filter-btn" onclick="filterBooks('halcyon', this)">Halcyon</button>
   </div>
 </div>
 
@@ -38,6 +39,8 @@ body_class: page-books
   </div>
 </section>
 {% endfor %}
+
+{% include halcyon-section.html catalog=true %}
 
 <script>
 function filterBooks(series, btn) {

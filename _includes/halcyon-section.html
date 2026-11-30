@@ -1,0 +1,27 @@
+{% comment %}
+  Halcyon trilogy block. The books live on their own site (halcyontrilogy.com),
+  so the covers link out. Used on the home page and the Books page.
+  Usage: {% include halcyon-section.html %}  or  {% include halcyon-section.html catalog=true %}
+{% endcomment %}
+{% assign hc = site.author_info.halcyon %}
+<section class="series-section series-section--halcyon{% if include.catalog %} catalog-section{% endif %}" id="halcyon"{% if include.catalog %} data-series="halcyon"{% endif %}>
+  <div class="container">
+    <div class="series-header">
+      <p class="series-genre">Techno-Thriller Trilogy</p>
+      <h2 class="series-title">Halcyon</h2>
+      <p class="series-description">Everyone wears Halcyon. The implant numbs pain, quiets fear and paints a softer world over a hard one. Three AIs run the systems behind it. Nobody asks what they want.</p>
+      <p class="series-status">Trigger &middot; Cascade &middot; Respite &middot; Advance readers wanted for Book One</p>
+    </div>
+    <div class="halcyon-covers">
+      <a href="{{ hc }}#trigger" target="_blank" rel="noopener"><img src="{{ hc }}assets/covers/trigger.jpg" alt="Trigger, Halcyon book one" loading="lazy"></a>
+      <a href="{{ hc }}#cascade" target="_blank" rel="noopener"><img src="{{ hc }}assets/covers/cascade.jpg" alt="Cascade, Halcyon book two" loading="lazy"></a>
+      <a href="{{ hc }}#respite" target="_blank" rel="noopener"><img src="{{ hc }}assets/covers/respite.jpg" alt="Respite, Halcyon book three" loading="lazy"></a>
+    </div>
+    <p class="halcyon-cta">
+      <a href="{{ hc }}" class="btn btn--gold" target="_blank" rel="noopener">Visit halcyontrilogy.com</a>
+      {% if site.author_info.updates %}
+      <a href="{{ site.author_info.updates }}" class="btn btn--outline-light" target="_blank" rel="noopener">Become an advance reader</a>
+      {% endif %}
+    </p>
+  </div>
+</section>
