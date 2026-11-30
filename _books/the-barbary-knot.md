@@ -1,11 +1,11 @@
 ---
 title: "The Barbary Knot"
 series: nomenclator-chronicles
-series_order: 5
+series_order: 1
 genre: historical-fiction
 era: "1585–1588"
 setting: "Mediterranean — Algiers, Istanbul, Malta, Venice, Spanish coast"
-cover: /covers/pirate-1-barbary-knot.svg
+cover: /covers/the-barbary-knot.jpg
 amazon_url: "#"
 status: complete
 protagonist: "Sir Domenico Zammit, a Maltese Knight of St. John"

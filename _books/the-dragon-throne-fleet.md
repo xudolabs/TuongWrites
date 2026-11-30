@@ -1,11 +1,11 @@
 ---
 title: "The Dragon Throne Fleet"
 series: nomenclator-chronicles
-series_order: 3
+series_order: 5
 genre: historical-fiction
 era: "1809–1810"
 setting: "South China Sea, Pearl River Delta, Macau, Guangdong Province"
-cover: /covers/pirate-5-dragon-throne-fleet.svg
+cover: /covers/the-dragon-throne-fleet.jpg
 amazon_url: "#"
 status: complete
 protagonist: "Duarte Ferreira, a disgraced Portuguese naval officer"

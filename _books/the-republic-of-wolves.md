@@ -1,11 +1,11 @@
 ---
 title: "The Republic of Wolves"
 series: nomenclator-chronicles
-series_order: 1
+series_order: 3
 genre: historical-fiction
 era: "1715–1718"
 setting: "Nassau (New Providence Island), the Carolinas, Florida Straits"
-cover: /covers/pirate-3-republic-of-wolves.svg
+cover: /covers/the-republic-of-wolves.jpg
 amazon_url: "#"
 status: complete
 protagonist: "Thomas Ashworth, a young English scribe"

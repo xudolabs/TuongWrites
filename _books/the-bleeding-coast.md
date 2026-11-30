@@ -5,7 +5,7 @@ series_order: 2
 genre: historical-fiction
 era: "1668–1669"
 setting: "Panama, Jamaica (Port Royal), Caribbean shipping lanes"
-cover: /covers/pirate-2-bleeding-coast.svg
+cover: /covers/the-bleeding-coast.jpg
 amazon_url: "#"
 status: complete
 protagonist: "Alejandro Vega, a Spanish deserter and translator"

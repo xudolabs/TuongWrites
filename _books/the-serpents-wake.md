@@ -5,7 +5,7 @@ series_order: 4
 genre: historical-fiction
 era: "1720–1722"
 setting: "Madagascar (Île Sainte-Marie), Mozambique Channel, Indian Ocean"
-cover: /covers/pirate-4-serpents-wake.svg
+cover: /covers/the-serpents-wake.jpg
 amazon_url: "#"
 status: complete
 protagonist: "Adaeze, a formerly enslaved woman of Fon origin from Dahomey"
