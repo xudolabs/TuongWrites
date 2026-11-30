@@ -29,7 +29,7 @@ A five-book series spanning sixteen centuries of Silk Road history, from 97 CE t
 
 ## Halcyon
 
-A techno-thriller trilogy (*Trigger*, *Cascade*, *Respite*) set in a near future where everyone wears Halcyon, an implant that numbs pain, quiets fear and paints a softer world over a hard one. Three AIs run the systems behind it, and nobody asks what they want. After three decades building data and AI systems, I wanted to ask. Advance readers are wanted for Book One: [halcyontrilogy.com]({{ site.author_info.halcyon }}){:target="_blank"}.
+A techno-thriller trilogy (*Trigger*, *Cascade*, *Respite*) set in a near future where everyone wears Halcyon, an implant that numbs pain, quiets fear and paints a softer world over a hard one. Three AIs run the systems behind it, and nobody asks what they want. After three decades building data and AI systems, I wanted to ask. Advance readers are wanted for Book One: [join the advance-reader team]({{ site.author_info.halcyon_arc }}){:target="_blank"} or visit [halcyontrilogy.com]({{ site.author_info.halcyon }}){:target="_blank"}.
 
 ## Other Work
 
@@ -37,7 +37,7 @@ A techno-thriller trilogy (*Trigger*, *Cascade*, *Respite*) set in a near future
 
 ## Connect
 
-[Get updates / become an advance reader]({{ site.author_info.updates }}){:target="_blank"} &middot; [LinkedIn]({{ site.author_info.linkedin }}){:target="_blank"} &middot; [Author Website]({{ site.author_info.website }}){:target="_blank"}
+[Get notified about new books]({{ site.author_info.updates }}){:target="_blank"} &middot; [LinkedIn]({{ site.author_info.linkedin }}){:target="_blank"} &middot; [Author Website]({{ site.author_info.website }}){:target="_blank"}
 
 </div>
 </div>

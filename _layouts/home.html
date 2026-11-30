@@ -5,6 +5,9 @@ body_class: page-home
 
 {{ content }}
 
+<!-- Halcyon trilogy (lives on its own site) -->
+{% include halcyon-section.html %}
+
 <!-- Series Sections -->
 {% for series in site.data.series %}
 <section class="series-section series-section--{{ series.color }}" id="{{ series.id }}">
@@ -41,9 +44,6 @@ body_class: page-home
 </section>
 {% endfor %}
 
-<!-- Halcyon trilogy (lives on its own site) -->
-{% include halcyon-section.html %}
-
 <!-- Author Preview -->
 <section class="author-preview" id="author-preview">
   <div class="container">
@@ -66,7 +66,7 @@ body_class: page-home
         </p>
         <a href="{{ '/about/' | relative_url }}" class="btn btn--outline">Read Full Bio</a>
         {% if site.author_info.updates %}
-        <a href="{{ site.author_info.updates }}" class="btn btn--outline" target="_blank" rel="noopener">Get Updates</a>
+        <a href="{{ site.author_info.updates }}" class="btn btn--outline" target="_blank" rel="noopener">Notify Me of New Books</a>
         {% endif %}
       </div>
     </div>

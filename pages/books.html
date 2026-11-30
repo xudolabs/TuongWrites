@@ -16,14 +16,16 @@ body_class: page-books
 <div class="filter-bar">
   <div class="container">
     <button class="filter-btn active" onclick="filterBooks('all', this)">All</button>
+    <button class="filter-btn" onclick="filterBooks('halcyon', this)">Halcyon</button>
     {% for series in site.data.series %}
     <button class="filter-btn" onclick="filterBooks('{{ series.id }}', this)">{{ series.title }}</button>
     {% endfor %}
-    <button class="filter-btn" onclick="filterBooks('halcyon', this)">Halcyon</button>
   </div>
 </div>
 
 <!-- All Books -->
+{% include halcyon-section.html catalog=true %}
+
 {% for series in site.data.series %}
 <section class="catalog-section" data-series="{{ series.id }}">
   <div class="container">
@@ -40,7 +42,6 @@ body_class: page-books
 </section>
 {% endfor %}
 
-{% include halcyon-section.html catalog=true %}
 
 <script>
 function filterBooks(series, btn) {
