@@ -130,6 +130,15 @@ ul, ol { list-style-position: inside; }
 .halcyon-covers a:hover { transform: translateY(-4px); }
 .halcyon-covers img { width: 200px; max-width: 28vw; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; box-shadow: 0 8px 30px rgba(0,0,0,0.5); }
 .halcyon-cta { text-align: center; }
+.halcyon-books { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; margin-bottom: 40px; }
+.halcyon-book { display: flex; flex-direction: column; color: var(--white); text-decoration: none; transition: transform 0.2s; }
+.halcyon-book:hover { transform: translateY(-4px); }
+.halcyon-book img { width: 100%; max-width: 220px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; box-shadow: 0 8px 30px rgba(0,0,0,0.5); margin: 0 auto 18px; }
+.halcyon-book__meta { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.55); }
+.halcyon-book__title { font-family: 'Cinzel', serif; font-size: 1.5rem; margin: 4px 0 6px; }
+.halcyon-book__hook { font-style: italic; color: #d4ad57; margin-bottom: 10px; }
+.halcyon-book__summary { font-size: 0.95rem; line-height: 1.6; color: rgba(255,255,255,0.8); }
+
 .halcyon-cta .btn + .btn, .author-preview__text .btn + .btn { margin-left: 12px; }
 .series-header { text-align: center; margin-bottom: 50px; }
 .series-genre {
